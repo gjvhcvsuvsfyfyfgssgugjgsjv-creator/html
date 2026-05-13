@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>深圳龙岗新世界188號5号地瑧悦2单元产品价值浅析（培训） · Guizang Deck</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@300;400;500;600&family=Noto+Serif+SC:wght@300;400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0a1f3d;
+    --ink-rgb:10,31,61;
+    --paper:#f1f3f5;
+    --paper-rgb:241,243,245;
+    --paper-tint:#e4e8ec;
+    --ink-tint:#152a4a;
+    --mono:"IBM Plex Mono",ui-monospace,monospace;
+    --serif-en:"Playfair Display","Source Serif 4",Georgia,serif;
+    --serif-body-en:"Source Serif 4",Georgia,serif;
+    --serif-zh:"Noto Serif SC",source-han-serif-sc,serif;
+    --sans-zh:"Noto Sans SC",source-han-sans-sc,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:100%;height:100%;overflow:hidden;background:var(--ink);color:var(--paper);font-family:var(--sans-zh);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  canvas.bg{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;display:block;transition:opacity 1.2s ease}
+  canvas#bg-light{opacity:0}
+  canvas#bg-dark{opacity:1}
+  body.light-bg canvas#bg-light{opacity:1}
+  body.light-bg canvas#bg-dark{opacity:0}
+  #deck{position:fixed;inset:0;width:10000vw;height:100vh;display:flex;flex-wrap:nowrap;transition:transform .9s cubic-bezier(.77,0,.175,1);z-index:10;will-change:transform}
+  .slide{width:100vw;height:100vh;flex:0 0 100vw;position:relative;padding:6vh 6vw 10vh 6vw;display:flex;flex-direction:column;overflow:hidden}
+  .slide.light{color:var(--ink);background:var(--paper)}
+  .slide.dark{color:var(--paper);background:var(--ink)}
+  .slide::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;transition:background .7s ease}
+  .slide.light::before{background:rgba(var(--paper-rgb),.78);backdrop-filter:blur(3px)}
+  .slide.dark::before{background:rgba(var(--ink-rgb),.78);backdrop-filter:blur(3px)}
+  .slide.hero.light::before{background:rgba(var(--paper-rgb),.16);backdrop-filter:none}
+  .slide.hero.dark::before{background:rgba(var(--ink-rgb),.12);backdrop-filter:none}
+  .slide.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+  .slide.hero.light::after{background:linear-gradient(180deg,rgba(var(--paper-rgb),.28) 0%,rgba(var(--paper-rgb),0) 14%,rgba(var(--paper-rgb),0) 86%,rgba(var(--paper-rgb),.28) 100%)}
+  .slide.hero.dark::after{background:linear-gradient(180deg,rgba(var(--ink-rgb),.32) 0%,rgba(var(--ink-rgb),0) 14%,rgba(var(--ink-rgb),0) 86%,rgba(var(--ink-rgb),.32) 100%)}
+  .chrome{display:flex;justify-content:space-between;align-items:flex-start;font-family:var(--mono);font-size:max(11px,.78vw);letter-spacing:.2em;text-transform:uppercase;opacity:.62}
+  .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-family:var(--mono);font-size:max(11px,.78vw);letter-spacing:.18em;text-transform:uppercase;opacity:.5}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:.6;margin-bottom:2.6vh}
+  .frame{flex:1;display:flex;flex-direction:column;min-height:0;overflow:hidden}
+  .frame.grid-2-7-5,.frame.grid-2-6-6,.frame.grid-2-8-4,.frame.grid-3-3,.frame.grid-6{display:grid}
+  .h-hero{font-family:var(--serif-zh);font-weight:900;font-size:10vw;line-height:.96;letter-spacing:-.02em}
+  .h-xl{font-family:var(--serif-zh);font-weight:700;font-size:6.2vw;line-height:1.08;letter-spacing:-.01em}
+  .h-sub{font-family:var(--serif-zh);font-weight:500;font-size:3.1vw;line-height:1.25;letter-spacing:0;opacity:.7}
+  .h-md{font-family:var(--serif-zh);font-weight:600;font-size:2.3vw;line-height:1.3}
+  .lead{font-family:var(--serif-zh);font-weight:400;font-size:1.75vw;line-height:1.5;opacity:.86}
+  .meta-row{display:flex;gap:1.2em;align-items:baseline;flex-wrap:wrap;font-family:var(--mono);font-size:max(12px,.92vw);letter-spacing:.16em;text-transform:uppercase;opacity:.6}
+  .stat-card{display:flex;flex-direction:column;gap:.8vh;align-items:flex-start;padding-top:1.6vh;border-top:1px solid currentColor;border-color:rgba(127,127,127,.3)}
+  .stat-card .stat-label{font-family:var(--mono);font-size:max(10px,.78vw);letter-spacing:.24em;text-transform:uppercase;opacity:.55}
+  .stat-card .stat-nb{font-family:var(--serif-en);font-weight:800;font-size:5.8vw;line-height:.9;letter-spacing:-.03em;font-feature-settings:"tnum";margin-top:.4vh}
+  .stat-card .stat-nb .stat-unit{font-family:var(--serif-zh);font-weight:500;font-size:.38em;letter-spacing:0;opacity:.72;margin-left:.14em}
+  .stat-card .stat-note{font-family:var(--sans-zh);font-weight:400;font-size:max(13px,1.05vw);line-height:1.5;opacity:.72;margin-top:.6vh}
+  .grid-4 .stat-card .stat-nb{font-size:5vw}
+  .grid-3 .stat-card .stat-nb{font-size:6.8vw}
+  .pipeline-section{margin-top:4.4vh;padding-top:2.8vh;border-top:1px dashed rgba(127,127,127,.32)}
+  .pipeline-section:first-of-type{border-top:0;padding-top:0;margin-top:3vh}
+  .pipeline-label{font-family:var(--mono);font-size:max(11px,.85vw);letter-spacing:.24em;text-transform:uppercase;opacity:.62;margin-bottom:2.2vh}
+  .pipeline{display:grid;grid-template-columns:repeat(5,1fr);gap:1.2vw}
+  .pipeline[data-cols="3"]{grid-template-columns:repeat(3,1fr)}
+  .step{display:flex;flex-direction:column;gap:.8vh;padding-top:1.4vh;border-top:1px solid currentColor;border-color:rgba(127,127,127,.35)}
+  .step-nb{font-family:var(--serif-en);font-style:italic;font-weight:500;font-size:1.15vw;opacity:.45}
+  .step-title{font-family:var(--sans-zh);font-weight:700;font-size:1.55vw;letter-spacing:.01em;line-height:1.2}
+  .step-desc{font-family:var(--sans-zh);font-weight:400;font-size:max(12px,.95vw);line-height:1.45;opacity:.72}
+  .grid-2-7-5{display:grid;grid-template-columns:7fr 5fr;gap:3vw 4vh;align-items:start}
+  .grid-2-6-6{display:grid;grid-template-columns:1fr 1fr;gap:3vw 4vh;align-items:start}
+  .grid-2-8-4{display:grid;grid-template-columns:8fr 4fr;gap:3vw 4vh;align-items:start}
+  .grid-3-3{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:minmax(0,1fr);gap:2.4vh 2vw}
+  .grid-6{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:4vw 6vw;flex:1;align-content:center;padding:2vh 0}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;flex:1;align-content:center}
+  .callout{padding:3vh 2.4vw;border-left:3px solid currentColor;position:relative;font-family:var(--serif-zh);font-size:max(15px,1.2vw);line-height:1.55;opacity:.92}
+  .slide.light .callout{background:rgba(var(--ink-rgb),.05)}
+  .slide.dark .callout{background:rgba(var(--paper-rgb),.06)}
+  .callout-src{display:block;margin-top:1.6vh;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+  ul.clean{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:1.3vh;font-family:var(--sans-zh);font-size:max(14px,1.08vw);line-height:1.65;opacity:.8}
+  .quote-lines{font-family:var(--serif-zh);font-weight:700;font-size:5.4vw;line-height:1.22;letter-spacing:-.01em;max-width:74vw}
+  .muted{opacity:.66}
+  .spacious{display:grid;gap:5vh;align-content:center;min-height:80vh}
+  [data-anim]{opacity:1}
+  body.motion-ready [data-anim]{opacity:0}
+  body.motion-ready [data-anim="left"]{transform:translateX(-24px)}
+  body.motion-ready [data-anim="right"]{transform:translateX(24px)}
+  body.motion-ready [data-anim="line"]{opacity:0;transform:translateY(10px)}
+  body.motion-ready [data-animate="pipeline"] [data-anim]{opacity:.15}
+  #nav{position:fixed;left:50%;bottom:2.6vh;transform:translateX(-50%);z-index:30;display:flex;gap:10px;padding:8px 14px;border-radius:999px;background:rgba(0,0,0,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  #nav .dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3);cursor:pointer;transition:all .3s ease;border:0;padding:0}
+  #nav .dot:hover{background:rgba(255,255,255,.5);transform:scale(1.15)}
+  #nav .dot.active{background:rgba(255,255,255,.95);width:22px;border-radius:999px}
+  body.light-bg #nav{background:rgba(255,255,255,.25)}
+  body.light-bg #nav .dot{background:rgba(var(--ink-rgb),.25)}
+  body.light-bg #nav .dot.active{background:rgba(var(--ink-rgb),.9)}
+  #hint{position:fixed;bottom:3vh;right:3vw;z-index:30;font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;opacity:.4;mix-blend-mode:difference;color:#aaa}
+  @media (max-width:900px){
+    .h-hero{font-size:14vw}
+    .h-xl{font-size:9vw}
+    .pipeline{grid-template-columns:repeat(2,1fr)}
+    .grid-2-7-5,.grid-2-6-6,.grid-2-8-4{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<canvas id="bg-dark" class="bg"></canvas>
+<canvas id="bg-light" class="bg"></canvas>
+<div id="hint">← → 翻页 · ESC 索引</div>
+<div id="deck">
+<section class="slide hero dark">
+  <div class="chrome"><div>深圳龙岗 · 新世界188號</div><div>Vol.01</div></div>
+  <div class="frame spacious">
+    <div class="kicker" data-anim>培训展示 · Ludies</div>
+    <h1 class="h-hero" style="font-size:8.6vw" data-anim>瑧悦2单元</h1>
+    <h2 class="h-sub" data-anim>产品价值浅析</h2>
+    <p class="lead" style="max-width:58vw" data-anim>以面积门槛、赠送效率、竞品错位与客户感知四条主线，重构一套更适合培训讲解的项目表达。</p>
+    <div class="meta-row" data-anim><span>深圳龙岗</span><span>·</span><span>5号地</span><span>·</span><span>2单元培训版</span></div>
+  </div>
+  <div class="foot"><div>项目价值提炼</div><div>01 / 12</div></div>
+</section>
+<section class="slide light">
+  <div class="chrome"><div>Agenda · 培训结构</div><div>02 / 12</div></div>
+  <div class="frame" style="padding-top:6vh">
+    <div class="kicker" data-anim>培训先看结构</div>
+    <h2 class="h-xl" data-anim>先统一讲法</h2>
+    <p class="lead" style="margin-bottom:5vh" data-anim>把原始材料重组为一条销售易复述、客户易感知的价值链。</p>
+    <div class="grid-6" style="margin-top:4vh">
+      <div class="stat-card" data-anim><div class="stat-label">01</div><div class="stat-nb">市场<span class="stat-unit">缺口</span></div><div class="stat-note">先回答片区客户真正缺什么。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">02</div><div class="stat-nb">产品<span class="stat-unit">定位</span></div><div class="stat-note">用更小面积换更完整功能。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">03</div><div class="stat-nb">赠送<span class="stat-unit">效率</span></div><div class="stat-note">赠送不止要多，更要能用。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">04</div><div class="stat-nb">分户<span class="stat-unit">表达</span></div><div class="stat-note">76 / 86 / 98 / 114 四个梯队。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">05</div><div class="stat-nb">客户<span class="stat-unit">演绎</span></div><div class="stat-note">把参数翻译成日常生活画面。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">06</div><div class="stat-nb">培训<span class="stat-unit">结论</span></div><div class="stat-note">沉淀成一线可直接复述的话术。</div></div>
+    </div>
+  </div>
+  <div class="foot"><div>培训目录</div><div>Act 0</div></div>
+</section>
+<section class="slide dark">
+  <div class="chrome"><div>Market Gap · 片区机会</div><div>03 / 12</div></div>
+  <div class="frame grid-2-7-5" style="padding-top:6vh">
+    <div style="display:flex; flex-direction:column; justify-content:space-between; gap:3vh">
+      <div>
+        <div class="kicker" data-anim>一句话总论</div>
+        <h2 class="h-xl" style="font-size:6.7vw" data-anim>少买面积，先买功能。</h2>
+        <p class="lead" style="margin-top:3vh" data-anim>区域市场真正缺的，不是更便宜的单价，而是更低门槛的完整居住功能。</p>
+      </div>
+      <div class="callout" data-anim>培训里最重要的第一句：<br><strong>本案的核心优势，是让客户用更小的建筑面积，买到更完整的三房 / 四房生活。</strong><div class="callout-src">Training Core Statement</div></div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:2.6vh; margin-top:8vh">
+      <div class="stat-card" data-anim><div class="stat-label">3房1卫门槛</div><div class="stat-nb">76<span class="stat-unit">㎡</span></div><div class="stat-note">竞品主流约 85㎡ 起步。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">3房2卫门槛</div><div class="stat-nb">86<span class="stat-unit">㎡</span></div><div class="stat-note">主流竞品多在 89–99㎡。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">4房门槛</div><div class="stat-nb">98<span class="stat-unit">㎡</span></div><div class="stat-note">100㎡内稀缺四房配置。</div></div>
+    </div>
+  </div>
+  <div class="foot"><div>先讲门槛，再讲单价</div><div>Gap</div></div>
+</section>
+<section class="slide light" data-animate="directional">
+  <div class="chrome"><div>Before / After · 对比方法</div><div>04 / 12</div></div>
+  <div class="frame" style="padding-top:5vh">
+    <div class="kicker" data-anim>培训方法</div>
+    <h2 class="h-xl" style="margin-bottom:4vh" data-anim>按房型比，不按单价硬比</h2>
+    <div class="grid-2-6-6" style="gap:5vw 4vh">
+      <div data-anim="left" style="padding:3vh 2vw; border-left:3px solid currentColor; opacity:.58">
+        <div class="kicker" style="opacity:.9">Before · 旧讲法</div>
+        <h3 class="h-md" style="margin-top:2vh">只报单价与面积</h3>
+        <ul class="clean" style="margin-top:3vh"><li>客户难感知同类功能差异。</li><li>容易陷入“谁更便宜”的低维比较。</li><li>赠送和使用率的价值被稀释。</li></ul>
+      </div>
+      <div data-anim="right" style="padding:3vh 2vw; border-left:3px solid currentColor">
+        <div class="kicker" style="opacity:.9">After · 新讲法</div>
+        <h3 class="h-md" style="margin-top:2vh">先比功能，再看总价</h3>
+        <ul class="clean" style="margin-top:3vh"><li>同样三房一卫，本案从 76㎡ 切入。</li><li>同样三房两卫，本案 86㎡ 就起步。</li><li>同样改善四房，本案更早进入客户预算带。</li></ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><div>讲法转变</div><div>Method</div></div>
+</section>
+<section class="slide hero light">
+  <div class="chrome"><div>Act I · 赠送价值</div><div>05 / 12</div></div>
+  <div class="frame spacious">
+    <div class="kicker" data-anim>Act I</div>
+    <h1 class="h-hero" style="font-size:8.3vw" data-anim>赠送，不只看多少。</h1>
+    <p class="lead" style="max-width:56vw" data-anim>培训必须把“赠送面积”升级成“可使用空间”的语言，这样客户才会真正觉得值。</p>
+  </div>
+  <div class="foot"><div>赠送与使用率</div><div>Transition</div></div>
+</section>
+<section class="slide dark">
+  <div class="chrome"><div>Gift Value · 数据提炼</div><div>06 / 12</div></div>
+  <div class="frame" style="padding-top:6vh">
+    <div class="kicker" data-anim>赠送核心</div>
+    <h2 class="h-xl" data-anim>多，还要可用。</h2>
+    <p class="lead" style="margin-bottom:5vh" data-anim>原材料反复强调凸窗全赠送、设备平台全赠送、阳台半赠送，真正要讲清的是空间兑现效率。</p>
+    <div class="grid-4" style="margin-top:5vh; display:grid; grid-template-columns:repeat(2,1fr); gap:3vh 3vw">
+      <div class="stat-card" data-anim><div class="stat-label">76A</div><div class="stat-nb">16.3<span class="stat-unit">㎡</span></div><div class="stat-note">使用率 101.1%，刚需爆款逻辑最强。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">86A</div><div class="stat-nb">15.5<span class="stat-unit">㎡</span></div><div class="stat-note">三房两卫起步小，赠送率高。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">98C</div><div class="stat-nb">16.7<span class="stat-unit">㎡</span></div><div class="stat-note">四房门槛低，功能配置完整。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">114</div><div class="stat-nb">15.7<span class="stat-unit">㎡</span></div><div class="stat-note">改善段要回到套内与景观感知。</div></div>
+    </div>
+  </div>
+  <div class="foot"><div>赠送价值矩阵</div><div>Data</div></div>
+</section>
+<section class="slide light" data-animate="pipeline">
+  <div class="chrome"><div>Talk Track · 讲解顺序</div><div>07 / 12</div></div>
+  <div class="frame">
+    <div class="kicker">Training Pipeline</div>
+    <h2 class="h-xl">推荐讲解路径</h2>
+    <div class="pipeline-section">
+      <div class="pipeline-label">客户认知建立 · Sales Flow</div>
+      <div class="pipeline" data-cols="5">
+        <div class="step" data-anim="step"><div class="step-nb">01</div><div class="step-title">定客户</div><div class="step-desc">先判定刚需、首改还是改善。</div></div>
+        <div class="step" data-anim="step"><div class="step-nb">02</div><div class="step-title">讲门槛</div><div class="step-desc">同功能下，少买多少面积。</div></div>
+        <div class="step" data-anim="step"><div class="step-nb">03</div><div class="step-title">讲赠送</div><div class="step-desc">把赠送解释为室内可用空间。</div></div>
+        <div class="step" data-anim="step"><div class="step-nb">04</div><div class="step-title">讲场景</div><div class="step-desc">把卫生间、阳台、玄关翻成生活。</div></div>
+        <div class="step" data-anim="step"><div class="step-nb">05</div><div class="step-title">收总价</div><div class="step-desc">最后回到预算与决策效率。</div></div>
+      </div>
+    </div>
+    <div class="pipeline-section">
+      <div class="pipeline-label">培训提醒 · Don’t Forget</div>
+      <div class="pipeline" data-cols="3">
+        <div class="step" data-anim="step"><div class="step-nb">A</div><div class="step-title">不只比单价</div><div class="step-desc">避免把项目拉进价格混战。</div></div>
+        <div class="step" data-anim="step"><div class="step-nb">B</div><div class="step-title">不只报数字</div><div class="step-desc">赠送与使用率必须转译。</div></div>
+        <div class="step" data-anim="step"><div class="step-nb">C</div><div class="step-title">不只讲户型</div><div class="step-desc">最后要落到家庭生活画面。</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><div>逐步点亮的讲解逻辑</div><div>Flow</div></div>
+</section>
+<section class="slide hero dark">
+  <div class="chrome"><div>Act II · 分户型表达</div><div>08 / 12</div></div>
+  <div class="frame spacious">
+    <div class="kicker" data-anim>Act II</div>
+    <h1 class="h-hero" style="font-size:8vw" data-anim>四个面积段，四套话术。</h1>
+    <p class="lead" style="max-width:58vw" data-anim>培训中不要把所有户型讲成同一种逻辑。76、86、98、114，对应的是完全不同的客户决策动机。</p>
+  </div>
+  <div class="foot"><div>分户型策略</div><div>Act II</div></div>
+</section>
+<section class="slide light">
+  <div class="chrome"><div>Product Matrix · 户型矩阵</div><div>09 / 12</div></div>
+  <div class="frame" style="padding-top:5vh">
+    <div class="kicker" data-anim>四类产品，一图记住</div>
+    <h2 class="h-xl" data-anim>每个面积段的价值锚点</h2>
+    <div class="grid-3-3" style="margin-top:4vh; grid-template-columns:repeat(2,1fr)">
+      <div class="callout" data-anim><strong>76㎡ · 三房一卫</strong><br>真产权三房爆款，低总价、低门槛、功能完整。<div class="callout-src">关键词：上车</div></div>
+      <div class="callout" data-anim><strong>86㎡ · 三房两卫</strong><br>多一个卫生间，不是参数升级，而是家庭舒适感跃迁。<div class="callout-src">关键词：舒适</div></div>
+      <div class="callout" data-anim><strong>98㎡ · 四房</strong><br>100㎡内做到四房，还能拆成产品力与景观两种卖法。<div class="callout-src">关键词：进阶</div></div>
+      <div class="callout" data-anim><strong>114㎡ · 改善四房</strong><br>套内、尺度、阳台、景观，一并构成生活方式升级。<div class="callout-src">关键词：改善</div></div>
+    </div>
+  </div>
+  <div class="foot"><div>户型记忆卡</div><div>Matrix</div></div>
+</section>
+<section class="slide dark">
+  <div class="chrome"><div>Scenario Selling · 客户感知</div><div>10 / 12</div></div>
+  <div class="frame grid-2-8-4" style="padding-top:6vh">
+    <div>
+      <div class="kicker" data-anim>不是讲参数，是讲生活</div>
+      <h2 class="h-xl" style="margin-top:1vh; margin-bottom:3vh" data-anim>把户型翻译成家庭画面</h2>
+      <p class="lead" style="margin-bottom:3vh" data-anim>早高峰不抢卫生间、孩子有独立房间、阳台可以喝茶、回家有玄关仪式感，这些都比参数本身更容易成交。</p>
+      <p data-anim style="font-family:var(--sans-zh); font-size:max(14px,1.15vw); line-height:1.75; opacity:.78; margin-bottom:2.4vh">培训时应把“U型厨房”“双阳台”“南北对流”“主景观看学校与远山”全部转成生活情境。客户最终买单的不是面积表，而是未来的居住体验。</p>
+      <div class="callout" style="margin-top:3vh" data-anim>讲刚需，就讲少花钱也能一步到位。<br>讲首改，就讲多一个卫生间带来的轻松。<br>讲改善，就讲每天看见的风景与空间从容。<div class="callout-src">Sales Translation</div></div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:2.2vh; margin-top:8vh">
+      <div class="stat-card" data-anim><div class="stat-label">刚需</div><div class="stat-nb">上车</div><div class="stat-note">先解决预算带内的真实三房。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">首改</div><div class="stat-nb">舒适</div><div class="stat-note">把功能升级成家庭秩序升级。</div></div>
+      <div class="stat-card" data-anim><div class="stat-label">改善</div><div class="stat-nb">进阶</div><div class="stat-note">套内与景观共同构成品质感。</div></div>
+    </div>
+  </div>
+  <div class="foot"><div>场景化表达</div><div>Scenario</div></div>
+</section>
+<section class="slide hero dark">
+  <div class="chrome"><div>The Question · 培训收束</div><div>11 / 12</div></div>
+  <div class="frame" style="display:grid; gap:8vh; align-content:center; min-height:80vh">
+    <div class="kicker" data-anim>Final Recall</div>
+    <h1 class="h-hero" style="font-size:6.8vw; line-height:1.15"><span data-anim style="display:block">客户为什么要在这里，</span><span data-anim style="display:block">更早做决定？</span></h1>
+    <p class="lead" style="max-width:52vw" data-anim>因为它不是简单便宜，而是在预算边界内，把完整生活提前交给客户。</p>
+  </div>
+  <div class="foot"><div>培训记忆点</div><div>Question</div></div>
+</section>
+<section class="slide light" data-animate="quote">
+  <div class="chrome"><div>Takeaway · 培训结论</div><div>12 / 12</div></div>
+  <div class="frame" style="display:grid; gap:5vh; align-content:center; min-height:80vh">
+    <div class="kicker" data-anim>四句话记住项目</div>
+    <blockquote class="quote-lines"><span data-anim="line" style="display:block">“门槛更低，</span><span data-anim="line" style="display:block">功能更完整，</span><span data-anim="line" style="display:block">赠送更可用，</span><span data-anim="line" style="display:block">表达更要生活化。”</span></blockquote>
+    <p class="lead muted" style="max-width:58vw" data-anim>用这四句做培训收束，也可以作为一线案场的统一表达底稿。</p>
+    <div class="meta-row" data-anim><span>Shenzhen 188</span><span>·</span><span>Unit 2</span><span>·</span><span>Training Deck</span></div>
+  </div>
+  <div class="foot"><div>培训结尾</div><div>End</div></div>
+</section>
+</div>
+<div id="nav"></div>
+<script>
+const VS = `attribute vec2 position;void main(){gl_Position=vec4(position,0.0,1.0);}`;
+const FS_DARK = `precision highp float;uniform vec2 u_resolution;uniform float u_time;uniform vec2 u_mouse;vec3 palette(float t,vec3 a,vec3 b,vec3 c,vec3 d){return a+b*cos(6.28318*(c*t+d));}void main(){vec2 uv=gl_FragCoord.xy/u_resolution.xy;vec2 p=uv*2.0-1.0;p.x*=u_resolution.x/u_resolution.y;vec2 m=u_mouse*2.0-1.0;m.x*=u_resolution.x/u_resolution.y;float md=length(p-m);float mr=sin(md*15.0-u_time*4.0)*exp(-md*3.0);p+=mr*0.08;vec2 p0=p;for(float i=1.0;i<4.0;i++){p.x+=0.1/i*sin(i*3.0*p.y+u_time*0.4)+0.05;p.y+=0.1/i*cos(i*2.0*p.x+u_time*0.3)-0.05;}float r=length(p);float ang=atan(p.y,p.x);vec3 a=vec3(0.12,0.12,0.13);vec3 b=vec3(0.03,0.04,0.05);vec3 c=vec3(1.0,1.0,1.0);vec3 d=vec3(0.1,0.2,0.4);vec3 col=palette(r*1.5+p0.x*0.5+u_time*0.1,a,b,c,d);float disp=sin(r*25.0-u_time*1.5+ang*2.0)*0.5+0.5;col+=vec3(disp*0.015,disp*0.01,disp*0.02);float hi=pow(sin(p.x*4.0+p.y*3.0+u_time)*0.5+0.5,8.0);col+=hi*0.08;vec3 base=vec3(0.05,0.05,0.06);col=mix(base,col,0.85);gl_FragColor=vec4(col,1.0);}`;
+const FS_LIGHT = `precision highp float;uniform vec2 u_resolution;uniform float u_time;uniform vec2 u_mouse;float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float noise(vec2 p){vec2 i=floor(p),f=fract(p);float a=hash(i),b=hash(i+vec2(1,0));float c=hash(i+vec2(0,1)),d=hash(i+vec2(1,1));vec2 u=f*f*(3.0-2.0*f);return mix(a,b,u.x)+(c-a)*u.y*(1.0-u.x)+(d-b)*u.x*u.y;}float fbm(vec2 p){float v=0.0,a=0.5;mat2 m=mat2(0.80,0.60,-0.60,0.80);for(int i=0;i<5;i++){v+=a*noise(p);p=m*p*2.02;a*=0.5;}return v;}void main(){vec2 uv=gl_FragCoord.xy/u_resolution.xy;vec2 p=uv;p.x*=u_resolution.x/u_resolution.y;vec2 m=u_mouse;m.x*=u_resolution.x/u_resolution.y;vec2 md=p-m;float dl=length(md);p+=normalize(md+vec2(0.0001))*exp(-dl*5.0)*0.03;vec2 q=vec2(fbm(p*1.8+u_time*0.07),fbm(p*1.8+vec2(5.2,1.3)+u_time*0.06));vec2 r=vec2(fbm(p*2.0+q*1.3+vec2(1.7,9.2)+u_time*0.05),fbm(p*2.0+q*1.3+vec2(8.3,2.8)+u_time*0.04));float f=fbm(p*2.2+r*1.5);vec3 silverDark=vec3(0.86,0.85,0.84);vec3 paper=vec3(0.955,0.945,0.925);vec3 col=mix(silverDark,paper,f);float ph=r.x*2.2+u_time*0.35;col+=vec3(0.78,0.62,0.92)*sin(ph)*0.055;col+=vec3(0.55,0.72,0.95)*sin(ph*0.8+2.0)*0.05;float hl=smoothstep(0.48,0.92,f);col+=hl*0.06;gl_FragColor=vec4(col,1.0);}`;
+const mouse={x:0.5,y:0.5};addEventListener('mousemove',e=>{mouse.x=e.clientX/innerWidth;mouse.y=e.clientY/innerHeight});
+function bootGL(canvasId, fsSrc){const canvas=document.getElementById(canvasId);const gl=canvas.getContext('webgl',{alpha:false,antialias:true});if(!gl) return ()=>false;const mk=(t,s)=>{const sh=gl.createShader(t);gl.shaderSource(sh,s);gl.compileShader(sh);return sh};const prog=gl.createProgram();gl.attachShader(prog,mk(gl.VERTEX_SHADER,VS));gl.attachShader(prog,mk(gl.FRAGMENT_SHADER,fsSrc));gl.linkProgram(prog);gl.useProgram(prog);const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]),gl.STATIC_DRAW);const pos=gl.getAttribLocation(prog,'position');gl.enableVertexAttribArray(pos);gl.vertexAttribPointer(pos,2,gl.FLOAT,false,0,0);const lRes=gl.getUniformLocation(prog,'u_resolution');const lT=gl.getUniformLocation(prog,'u_time');const lM=gl.getUniformLocation(prog,'u_mouse');const resize=()=>{const d=Math.min(window.devicePixelRatio||1,2);canvas.width=innerWidth*d;canvas.height=innerHeight*d;gl.viewport(0,0,canvas.width,canvas.height);};addEventListener('resize',resize);resize();return (tSec)=>{gl.uniform2f(lRes,canvas.width,canvas.height);gl.uniform1f(lT,tSec);gl.uniform2f(lM,mouse.x,1-mouse.y);gl.drawArrays(gl.TRIANGLES,0,6);return true;};}
+const drawDark=bootGL('bg-dark',FS_DARK);const drawLight=bootGL('bg-light',FS_LIGHT);const t0=Date.now();(function loop(){const t=(Date.now()-t0)/1000;drawDark(t);drawLight(t);requestAnimationFrame(loop);})();
+const deck=document.getElementById('deck');const slides=deck.querySelectorAll('.slide');const nav=document.getElementById('nav');let idx=0,total=slides.length,lock=false;deck.style.width=(total*100)+'vw';slides.forEach((s,i)=>{const b=document.createElement('button');b.className='dot';b.dataset.i=i;b.setAttribute('aria-label','Page '+(i+1));b.onclick=()=>go(i);nav.appendChild(b);});
+function go(n){if(lock)return;idx=Math.max(0,Math.min(total-1,n));deck.style.transform=`translateX(${-idx*100}vw)`;nav.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===idx));const el=slides[idx];const th=el.dataset.theme || (el.classList.contains('light')?'light':(el.classList.contains('dark')?'dark':'dark'));document.body.classList.toggle('light-bg',th==='light');if(window.__playSlide) setTimeout(()=>window.__playSlide(idx), 450);lock=true;setTimeout(()=>lock=false,700);}
+let overviewOn=false;const ov=document.createElement('div');ov.id='overview';ov.style.cssText='position:fixed;inset:0;z-index:100;background:rgba(var(--ink-rgb),.92);backdrop-filter:blur(12px);display:none;overflow-y:auto;padding:4vh 4vw';document.body.appendChild(ov);
+function buildOverview(){ov.innerHTML='';const grid=document.createElement('div');grid.style.cssText='display:grid;grid-template-columns:repeat(4,1fr);gap:2vh 1.6vw;max-width:90vw;margin:0 auto';slides.forEach((s,i)=>{const card=document.createElement('div');card.style.cssText='cursor:pointer;border-radius:6px;overflow:hidden;border:2px solid '+(i===idx?'rgba(var(--paper-rgb),.8)':'rgba(var(--paper-rgb),.15)')+';transition:border-color .2s';card.onmouseenter=()=>card.style.borderColor='rgba(var(--paper-rgb),.6)';card.onmouseleave=()=>card.style.borderColor=i===idx?'rgba(var(--paper-rgb),.8)':'rgba(var(--paper-rgb),.15)';const wrap=document.createElement('div');wrap.style.cssText='width:100%;aspect-ratio:16/9;overflow:hidden;position:relative;pointer-events:none;background:'+(s.classList.contains('light')?'var(--paper)':'var(--ink)');const clone=s.cloneNode(true);clone.style.cssText='width:100vw;height:100vh;transform:scale('+(1/4.5)+');transform-origin:top left;position:absolute;top:0;left:0;pointer-events:none';wrap.appendChild(clone);const label=document.createElement('div');label.style.cssText='padding:6px 10px;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--paper);opacity:.7';label.textContent=(i+1)+' / '+total;card.appendChild(wrap);card.appendChild(label);card.onclick=()=>{toggleOverview();go(i)};grid.appendChild(card);});ov.appendChild(grid);}function toggleOverview(){overviewOn=!overviewOn;if(overviewOn){buildOverview();ov.style.display='block';}else{ov.style.display='none';}}
+addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();toggleOverview();return;}if(overviewOn)return;if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '||e.key==='ArrowDown'){if(window.__pipeAdvance && window.__pipeAdvance()) return;go(idx+1);return;}if(e.key==='ArrowLeft'||e.key==='PageUp'||e.key==='ArrowUp')go(idx-1);if(e.key==='Home')go(0);if(e.key==='End')go(total-1);});
+let wheelTO=null,wheelAcc=0;addEventListener('wheel',e=>{wheelAcc+=e.deltaY+e.deltaX;if(Math.abs(wheelAcc)>50){if(wheelAcc>0 && window.__pipeAdvance && window.__pipeAdvance()){wheelAcc=0;}else{go(idx+(wheelAcc>0?1:-1));wheelAcc=0;}}clearTimeout(wheelTO);wheelTO=setTimeout(()=>wheelAcc=0,150);},{passive:true});
+let tx=0,ty=0;addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});addEventListener('touchend',e=>{const dx=(e.changedTouches[0].clientX-tx);const dy=(e.changedTouches[0].clientY-ty);if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){if(dx<0 && window.__pipeAdvance && window.__pipeAdvance()) return;go(idx+(dx<0?1:-1));}},{passive:true});go(0);
+</script>
+<script type="module">
+let motion;try { motion = await import('./assets/motion.min.js'); } catch(e1) { try { motion = await import('https://cdn.jsdelivr.net/npm/motion@11.11.17/+esm'); } catch(e2) { document.querySelectorAll('[data-anim]').forEach(el=>{el.style.opacity='1';el.style.transform='none'}); document.querySelectorAll('[data-animate="pipeline"] [data-anim]').forEach(el=>el.style.opacity='1'); }}
+if(motion){const { animate, stagger } = motion;document.body.classList.add('motion-ready');const EASE = [.22, 1, .36, 1];const slides=[...document.querySelectorAll('.slide')];let pipeStep=-1;let lastIdx=-1;function resetAnims(slide){slide.querySelectorAll('[data-anim]').forEach(el=>{el.style.opacity='';el.style.transform='';});}function playSlide(i){const slide=slides[i];if(!slide) return;lastIdx=i;const recipe=slide.dataset.animate || (slide.classList.contains('hero') ? 'hero' : 'cascade');if(recipe==='pipeline'){pipeStep=-1;slide.querySelectorAll('[data-anim]').forEach(el=>{el.style.opacity='0.15';el.style.transform='none';});return;}resetAnims(slide);const all=[...slide.querySelectorAll('[data-anim]')];if(!all.length) return;if(recipe==='directional'){const lefts=all.filter(el=>el.dataset.anim==='left');const rights=all.filter(el=>el.dataset.anim==='right');const others=all.filter(el=>!['left','right','divider'].includes(el.dataset.anim));if(others.length) animate(others,{opacity:[0,1], y:[12,0]},{duration:.6, delay:stagger(.1, {start:.15}), easing:EASE});if(lefts.length) animate(lefts,{opacity:[0,1], x:[-24,0]},{duration:.8, delay:.35, easing:EASE});if(rights.length) animate(rights,{opacity:[0,1], x:[24,0]},{duration:.8, delay:1.0, easing:EASE});return;}if(recipe==='quote'){const lines=all.filter(el=>el.dataset.anim==='line');const others=all.filter(el=>el.dataset.anim!=='line');if(others.length) animate(others,{opacity:[0,1], y:[8,0]},{duration:.6, delay:stagger(.12, {start:.2}), easing:EASE});if(lines.length) animate(lines,{opacity:[.35,1], y:[10,0]},{duration:.8, delay:stagger(.55, {start:.5}), easing:EASE});return;}if(recipe==='hero'){animate(all,{opacity:[0,1], y:[14,0]},{duration:.9, delay:stagger(.16, {start:.2}), easing:EASE});return;}animate(all,{opacity:[0,1], y:[16,0]},{duration:.75, delay:stagger(.1, {start:.15}), easing:EASE});}function pipeAdvance(){const slide=slides[lastIdx];if(!slide || slide.dataset.animate !== 'pipeline') return false;const steps=[...slide.querySelectorAll('[data-anim="step"]')];if(pipeStep >= steps.length - 1) return false;pipeStep++;animate(steps[pipeStep],{opacity:[0.15,1], y:[8,0]},{duration:.5, easing:EASE});return true;}window.__playSlide = playSlide;window.__pipeAdvance = pipeAdvance;playSlide(0);}
+</script>
+</body>
+</html>
